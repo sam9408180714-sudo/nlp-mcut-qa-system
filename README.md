@@ -45,3 +45,18 @@
 - [x] **比較兩種檢索**：10 個校規問題人工判斷 hit@3 → TF-IDF 0.4、BM25 0.5、句向量 0.8；換句話說的問題，關鍵字檢索為 0、句向量為 0.6（任務 3-A、3-B）。
 - [x] **自己設計 2 題**（任務 3-C）並完成 3 題反思。
 - **新增檔案**：`notebooks/10_setup.ipynb`、`notebooks/10_vector_similarity.ipynb`、`week10_retrieval_comparison.json`
+
+### Week 12: Chunking Strategies & Vector Index
+- [x] **依結構切塊**：執行 `src/rechunk_v2.py`，產生 `data/processed_v2/`（策略 C、D）
+- [x] **固定長度 + 重疊**：完成 `fixed_chunks`（策略 B）
+- [x] **向量索引**：儲存 `data/embeddings/week12_v2_emb.npy`（策略 D，第 14 週使用）
+- [x] **自動評估**：完成 `hit_at_k`、`topk_chars`，比較 4 種策略
+  | 策略 | hit@3 | hit@5 |
+  |---|---|---|
+  | A 第8週 | 0.75 | 0.79 |
+  | B 固定長度+重疊 | 0.79 | 0.79 |
+  | C 依條文(無標題) | 0.67 | 0.83 |
+  | D 依條文+標題 | 0.71 | 0.92 |
+- [x] **自己出題**：2 題，看 A、B、D 的排名
+- [ ] (選做) 改一個設定再比較一次
+- **新增檔案**：`notebooks/12_vector_indexing.ipynb`、`src/rechunk_v2.py`、`week12_retrieval_eval.json`

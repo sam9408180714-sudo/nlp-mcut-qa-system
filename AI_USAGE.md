@@ -6,7 +6,7 @@
 
 | 工具 (例：ChatGPT、Gemini、Claude、Copilot) | 版本 / 方案 (例：免費版) | 用在哪幾週 |
 |---|---|---|
-| Claude (Anthropic) | claude.ai | Week 02、Week 04、Week 08、Week 09、Week 10、Week 12 |
+| Claude (Anthropic) | claude.ai | Week 02、Week 04、Week 08、Week 09、Week 10、Week 12、Week 13 |
 
 ---
 
@@ -111,6 +111,19 @@
 - **我怎麼確認 AI 的答案是對的**：TODO 1–3 用 notebook 的 assert 檢查；自己出的 2 題，先用程式確認答案片段「須檢附相關證明文件（死亡證明或訃聞）方得請假」真的在 `data/processed_v2/` 的條文裡（學生請假作業辦法第四條），再看 A、B、D 的排名；反思裡的數字（hit@5、前 5 名總字數、N10 排第 122 名、Q08 排第 84 名）都對照 notebook 的輸出表。
 - **和老師的結果不一樣的地方**：我的重新切塊是 267 個 chunks（老師 264 個），B 的 hit@3 是 0.79（老師 0.67）。B、C、D 的程式和老師相同，差別應該來自輸入的 `raw_*.md`：我第 8 週跑 Docling 時關掉了 OCR，轉出來的文字和老師的不完全一樣（這是推測，沒有逐檔比對）。D 的 hit@5 = 0.92、前 5 名總字數最大 1,832 字，和老師的結論一致。
 - **下次我會怎麼做**：差異小的時候看排名表，不要只看 hit@3；例如 B 的 hit@3 最高，但 hit@1 和 hit@5 都不如 D。
+
+---
+
+## Week 13：API key 設定與檢查
+
+- **我請 AI 幫忙做什麼**：協助設定 Groq API（在 `.gitignore` 加入 `.env`、在 `requirements.txt` 加入 `openai`、`python-dotenv`、安裝套件），執行 `13_api_check.ipynb` 並草擬反思。API key 是我自己在 console.groq.com 建立、自己貼進 `.env` 的，沒有寫進 notebook 或這份文件。
+- **我寫的關鍵提示詞** (只貼你自己寫的部分)：
+  ```text
+  做第十三周作業 直接幫我做好上傳（附上投影片）。
+  ```
+- **AI 的答案第一次就能用嗎？** [x] 能（API 檢查通過、`week13_api_check.json` 已產生）　[ ] 不能
+- **我怎麼確認 AI 的答案是對的**：notebook 的檢查都出現 ✅；`git check-ignore .env` 確認 `.env` 會被忽略；commit 前用 `git status` 確認沒有 `.env`，並檢查 notebook 和 JSON 裡沒有 key。模型沒給條文的兩個回答，我對照校規：停修 2 科答對，心理健康假答 30 天是錯的（校規 7 天）。
+- **下次我會怎麼做**：第 14 週先檢索條文，再要求模型只根據條文回答、找不到就說找不到。
 
 ---
 

@@ -62,3 +62,6 @@ data/embeddings/
 # Week 12
 data/processed_v2/
 data/processed_v2_800/
+
+# Week 13：API key 不可上傳
+.env

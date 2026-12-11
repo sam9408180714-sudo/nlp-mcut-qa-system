@@ -67,5 +67,8 @@
 - [x] **生成 G**：Groq openai/gpt-oss-120b，引用條號、找不到就說找不到
 - [x] **11 題測試**：答對 6 / 8，校規沒有時說找不到 3 / 3
 - [x] **自己出 3 題並親自查證**
-- [ ] （自學，12/27 前）Streamlit 網頁介面 app/app.py
-- **新增檔案**：`notebooks/week14/14_rag_pipeline.ipynb`、`week14_rag_results.json`
+- [x] （自學，12/27 前）Streamlit 網頁介面 app/app.py
+  - 我的修改：側邊欄加上姓名與學號、3 個「範例問題」按鈕、滑桿調整取前幾名（1–10）、網址加 `?q=問題` 會自動查詢
+  - 執行方式（專案根目錄、有 `(.venv)`）：`pip install streamlit` → `streamlit run app/app.py` → 瀏覽器自動打開
+  - 截圖：`app/screenshot.png`
+- **新增檔案**：`notebooks/week14/14_rag_pipeline.ipynb`、`week14_rag_results.json`、`app/app.py`、`app/screenshot.png`

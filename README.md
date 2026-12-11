@@ -60,3 +60,12 @@
 - [x] **自己出題**：2 題，看 A、B、D 的排名
 - [ ] (選做) 改一個設定再比較一次
 - **新增檔案**：`notebooks/12_vector_indexing.ipynb`、`src/rechunk_v2.py`、`week12_retrieval_eval.json`
+
+### Week 14: RAG Pipeline
+- [x] **檢索 R**：retrieve，用第 12 週的索引（策略 D）取前 5 名
+- [x] **組合提示 A**：build_prompt，只送中文 embed_text
+- [x] **生成 G**：Groq openai/gpt-oss-120b，引用條號、找不到就說找不到
+- [x] **11 題測試**：答對 6 / 8，校規沒有時說找不到 3 / 3
+- [x] **自己出 3 題並親自查證**
+- [ ] （自學，12/27 前）Streamlit 網頁介面 app/app.py
+- **新增檔案**：`notebooks/week14/14_rag_pipeline.ipynb`、`week14_rag_results.json`

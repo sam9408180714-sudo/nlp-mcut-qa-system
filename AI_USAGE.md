@@ -6,7 +6,7 @@
 
 | 工具 (例：ChatGPT、Gemini、Claude、Copilot) | 版本 / 方案 (例：免費版) | 用在哪幾週 |
 |---|---|---|
-| Claude (Anthropic) | claude.ai | Week 02、Week 04、Week 08、Week 09、Week 10、Week 12、Week 13 |
+| Claude (Anthropic) | claude.ai | Week 02、Week 04、Week 08、Week 09、Week 10、Week 12、Week 13、Week 14 |
 
 ---
 
@@ -124,6 +124,19 @@
 - **AI 的答案第一次就能用嗎？** [x] 能（API 檢查通過、`week13_api_check.json` 已產生）　[ ] 不能
 - **我怎麼確認 AI 的答案是對的**：notebook 的檢查都出現 ✅；`git check-ignore .env` 確認 `.env` 會被忽略；commit 前用 `git status` 確認沒有 `.env`，並檢查 notebook 和 JSON 裡沒有 key。模型沒給條文的兩個回答，我對照校規：停修 2 科答對，心理健康假答 30 天是錯的（校規 7 天）。
 - **下次我會怎麼做**：第 14 週先檢索條文，再要求模型只根據條文回答、找不到就說找不到。
+
+---
+
+## Week 14：RAG 檢索增強生成
+
+- **我請 AI 幫忙做什麼**：完成 `14_rag_pipeline.ipynb` 的 TODO 1–3（`retrieve`、`build_prompt`、`rag`）、挑 TODO 4 的 3 題（第 1 題沿用我第 12 週的喪假題目），並草擬查證說明和 3 題反思。
+- **我寫的關鍵提示詞** (只貼你自己寫的部分)：
+  ```text
+  幫我做這周作業（附上 week14_rag.zip）。
+  ```
+- **AI 的答案第一次就能用嗎？** [x] 能（TODO 1–3 的 ✅ 檢查都通過，11 題測試答對 6 / 8、校規沒有 3 / 3 說找不到）　[ ] 不能
+- **我怎麼確認 AI 的答案是對的**：TODO 1–3 用 notebook 的 assert 檢查；自己的 3 題逐條打開 `data/processed_v2/` 的條文對照：喪假看學生請假作業辦法第 4 條、宿網流量看學生宿舍學術網路使用及管理辦法第 6 條（每天 8GB），健身房在 267 個 chunks 裡搜尋「健身」是 0 筆。也發現 N11 回答內容對，但模型寫的引用是第 5 條，答案其實在第 3 條，所以要看程式列出的來源。
+- **下次我會怎麼做**：Q08 檢索沒找到、Q04 條文有給卻說找不到；期末前試試關鍵字 + 語意混合檢索，問題也要問清楚身分（例如「大學部學生」）。
 
 ---
 

@@ -143,7 +143,7 @@
 
 ## Week 15：期末技術挑戰
 
-- **我請 AI 幫忙做什麼**：用我的學號和 SEED（MAPLE699）執行 `15_final_questions.ipynb` 取得指定問題（驗證碼 b8e8da50）；把第 14 週完成的 `rag` 程式放進 `15_final_rag.ipynb`，問兩個指定問題、兩個注入提示詞和第 3 節的實驗；用 `find()` 查證，並草擬 `FINAL_REPORT.md`。
+- **我請 AI 幫忙做什麼**：用我的學號和 SEED（MAPLE699）執行 `15_final_questions.ipynb` 取得指定問題（驗證碼 b8e8da50）；在 `14_rag_pipeline.ipynb` 只執行到 `rag` 的 ✅，在最下面新增格子問兩個指定問題、兩個注入提示詞和第 3 節的實驗；用 `find()` 查證，並草擬 `FINAL_REPORT.md`。
 - **我寫的關鍵提示詞** (只貼你自己寫的部分)：
   ```text
   這個是期末考 幫我做（附上 week15_FINAL_REPORT.zip 和 SEED 的照片）。
